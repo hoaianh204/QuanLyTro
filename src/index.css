@@ -5,7 +5,6 @@
   /* custome tailwind */
 }
 
-
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
