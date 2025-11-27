@@ -20,8 +20,8 @@ export default function Header() {
   };
 
   return (
-    <header className="w-full bg-white border-b shadow-sm h-20 flex items-center py-1">
-      <div className="flex items-center justify-between w-full px-4">
+    <header className="w-full bg-white border-b shadow-sm h-14 flex items-center py-1">
+      <div className="flex items-center justify-between w-full px-3">
 
         {/* LEFT: Logo... (giữ nguyên) */}
         <div className="flex items-center gap-3">
@@ -33,7 +33,7 @@ export default function Header() {
         </div>
 
         {/* RIGHT: Buttons */}
-        <div className="flex items-center gap-3 ">
+        <div className="flex items-center gap-2 ">
           
           <Dialog open={open} onOpenChange={handleOpenChange}>
             {/* Nút Đăng nhập -> Mở Dialog Login */}
